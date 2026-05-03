@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+/* Optional: Custom scan animation for your VeriShield UI */
+@theme {
+  --animate-scan: scan 3s linear infinite;
+
+  @keyframes scan {
+    0% { top: 0%; }
+    100% { top: 100%; }
+  }
+}
+
+:root {
+  background-color: #0f172a; /* matches slate-900 */
+}
